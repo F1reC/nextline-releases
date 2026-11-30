@@ -6,7 +6,7 @@ NextLine 是一个悬在会议窗口上面的小窗口：实时双语字幕让�
 
 ## 下载
 
-到 [Releases](https://github.com/F1reC/nextline-releases/releases/latest) 下载：Mac 是 `.dmg`，Windows 是 `.zip`。
+到 [Releases](https://github.com/F1reC/nextline-releases/releases/latest) 下载：Mac 是 `.dmg`，Windows 是 `NextLine-Setup-版本号.exe`。
 
 翻译和提示调用 DeepSeek 的接口，密钥是你自己的，填在设置里。
 
@@ -24,8 +24,8 @@ NextLine 是一个悬在会议窗口上面的小窗口：实时双语字幕让�
 
 需要 64 位的 Windows 10 或 11。这个版本还没有充分测试，可能遇到打不开或出错的情况。
 
-1. 解压 `.zip`
-2. 运行文件夹里的 `NextLine.exe`，不用安装
-3. Windows 提示“未知发布者”时，点“更多信息”，再点“仍要运行”
+1. 下载 `NextLine-Setup-版本号.exe`，双击
+2. Windows 提示“已保护你的电脑”时，点“更多信息”，再点“仍要运行”
+3. 它会自己装好并打开，桌面和开始菜单里会多一个 NextLine 图标
 
 这个仓库只放安装包。
